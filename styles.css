@@ -74,7 +74,7 @@ body:has(.blog-article) .reading-progress { display: block; }
 /* ---------- 5. Hero ---------- */
 .hero { padding: 5rem 1.25rem 4rem; }
 .hero-inner { max-width: var(--max-width); margin: 0 auto; display: flex; gap: 2.5rem; align-items: center; }
-.hero-photo { width: 160px; height: 160px; border-radius: 50%; object-fit: cover; flex-shrink: 0; border: 5px solid var(--bg-card); box-shadow: 0 8px 26px rgba(36, 41, 46, .14); }
+.hero-photo { width: 160px; height: auto; object-fit: contain; flex-shrink: 0; filter: drop-shadow(0 8px 18px rgba(36, 41, 46, .14)); }
 .hero-kicker { color: var(--accent-dark); font-weight: 600; letter-spacing: .06em; text-transform: uppercase; font-size: .82rem; margin: 0; }
 .hero-title { font-size: clamp(2rem, 5vw, 3.25rem); margin: .4rem 0 1rem; }
 .hero-tagline { font-size: 1.15rem; color: var(--text-muted); max-width: 640px; }
@@ -95,10 +95,32 @@ body:has(.blog-article) .reading-progress { display: block; }
 .highlight-label { display: block; font-size: .8rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: .04em; }
 
 /* ---------- 8. Research cards ---------- */
-.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.25rem; }
 .research-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; }
 .research-card h3 { margin-top: .5rem; color: var(--text-main); }
 .research-icon { font-size: 1.8rem; }
+
+/* ---------- 8b. Featured research ---------- */
+.project-details { grid-column: 1 / -1; }
+.project-toggle { background: none; border: 0; padding: 0; font: inherit; font-weight: 600; color: var(--accent-dark); cursor: pointer; }
+.project-toggle::after { content: none !important; }
+.project-card.is-expandable { cursor: pointer; }
+.project-card.is-expanded { border-color: var(--accent); }
+.featured-card { background: var(--bg-card); border: 1px solid var(--border); border-top: 4px solid var(--accent); border-radius: var(--radius); padding: 2rem; box-shadow: var(--shadow-card); }
+.featured-kicker { color: var(--accent-dark); font-weight: 600; letter-spacing: .06em; text-transform: uppercase; font-size: .8rem; margin: 0; }
+.featured-title { font-size: clamp(1.35rem, 2.6vw, 1.8rem); margin: .3rem 0 .2rem; }
+.featured-meta { color: var(--text-muted); font-size: .9rem; margin: 0 0 1rem; }
+.featured-card h4 { font-family: var(--font-heading); margin: 1.6rem 0 .6rem; }
+.stat-grid { list-style: none; padding: 0; margin: 1.5rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1rem; }
+.stat-grid li { background: var(--bg-main); border-radius: var(--radius); padding: 1rem 1.1rem; display: flex; flex-direction: column; }
+.stat-value { font-family: var(--font-heading); font-size: 2rem; font-weight: 700; color: var(--accent-dark); line-height: 1.2; }
+.stat-label { font-weight: 600; }
+.stat-note { font-size: .85rem; color: var(--text-muted); line-height: 1.45; }
+.findings li { margin-bottom: .6rem; }
+.featured-figure { margin: 1.5rem 0 0; }
+.featured-figure img { width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--border); }
+.featured-figure figcaption { font-size: .88rem; color: var(--text-muted); margin-top: .6rem; line-height: 1.5; }
+.featured-caveat { font-size: .92rem; color: var(--text-muted); border-left: 3px solid var(--accent); padding-left: 1rem; margin-top: 1.5rem; }
 
 /* ---------- 9. Projects & blog cards ---------- */
 .project-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.4rem; }

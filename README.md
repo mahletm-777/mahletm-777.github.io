@@ -2,96 +2,42 @@
 
 # Mahlet Molla
 
-**AI Safety · LLM Evaluation · Machine Learning**
+**Computational Physics · Machine Learning · AI Safety**
 
-_PhD in Materials Science & Engineering · AI safety researcher · Technical evaluator_
+_Understanding emergence. Evaluating intelligence. Advancing AI safety._
 
 [![Visit portfolio](https://img.shields.io/badge/Visit_Portfolio-mahletm--777.github.io-5c7955?style=for-the-badge)](https://mahletm-777.github.io/)
 
-<img src="assets/profile-photo-placeholder.jpg" alt="Portrait of Mahlet Molla" width="180">
+<img src="assets/profile-photo.png" alt="Portrait of Mahlet Molla" width="180">
 
 </div>
 
 ## About
 
-I currently work as an LLM and agentic AI evaluator at Scale AI, where I design and run evaluations that probe model reasoning, tool use, and reliability.
+I study how AI agents can coordinate in ways their operators didn't intend, and how well monitors catch it. Since October 2026 I've worked on this in an Apart Research sprint and a follow-up project.
 
-I recently completed my PhD in Materials Science and Engineering, where I used Python for machine learning and data science to understand and predict material behavior from experimental and simulation data.
+At Scale AI I evaluate LLM reasoning and agentic systems: rubric-based grading, reading model traces, and sorting recurring failures across 20+ model variants.
 
-I am transitioning into technical AI safety. I completed the BlueDot Impact Technical AI Safety course and an Apart Research sprint on AI collusion.
+My PhD at the University of Michigan (2026) used first-principles simulations, molecular dynamics and machine-learned interatomic potentials to understand ferroelectric nitride alloys, leading to a co-first-author paper in *Nature* and contributing to a patent.
 
 ## Research interests
 
-<table>
-<tr>
-<td width="50%">
+- **Emergent misalignment and model behavior:** signals in chain-of-thought, tool use and interaction patterns.
+- **Mechanistic interpretability and internal representations:** persona vectors, activation-based analysis.
+- **Multi-agent collusion and covert coordination:** telling covert collusion apart from benign cooperation.
+- **Behavioral monitoring and evaluation:** combining messages, actions, tool calls and history.
+- **Generalization and robustness of evaluations:** across models, environments, games and prompts.
 
-### 🧪 LLM & Agent Evaluation
-
-Designing rigorous evaluations for reasoning, tool use, and long-horizon agent behavior.
-
-</td>
-<td width="50%">
-
-### 🤝 Multi-agent Collusion
-
-Detecting when AI agents coordinate in unintended ways and studying how to monitor for it.
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🛡️ AI Safety & Alignment
-
-Scalable oversight, dangerous-capability evaluations, and robustness.
-
-</td>
-<td width="50%">
-
-### ⚛️ ML for Science
-
-Applying machine learning and data science to materials discovery and characterization.
-
-</td>
-</tr>
-</table>
-
-## Projects & Publications
+## Projects & publications
 
 | Project | Focus |
 | --- | --- |
-| [AI Collusion Research Sprint](https://github.com/your-username/ai-collusion) | AI Safety |
-| [Evaluating Agentic AI Systems](https://mahletm-777.github.io/#blog) | Evaluation · AI Safety |
-| [Machine Learning for Materials Properties](https://doi.org/) | Publication · ML for Science |
+| [Multi-Agent Coordination Evaluation](https://github.com/mahletm-777/Read-Between-the-Agents): Apart Research sprint + follow-up, Oct–Dec 2026 | AI Safety · Evaluation |
+| [LLM Debates](https://github.com/mahletm-777/LLM-Debates) | AI Safety |
+| [Electric-field-induced domain walls in wurtzite ferroelectrics](https://doi.org/10.1038/s41586-025-08812-7), *Nature* (2025), co-first author | ML for Science · Publication |
+| [CNN for a Magnetic Phase Transition](https://github.com/mahletm-777/2DIsing_CNN) | ML for Science |
+| [High-Performance BTE Solver: Testing Infrastructure](https://github.com/awvio/ners570_bte) (team project) | Evaluation |
 
-## Tech Blog
+## Contact
 
-- **[From Materials Science to AI Safety](https://mahletm-777.github.io/#blog)** — Why I'm making the switch and what transferred from my PhD.
-- **[What I Learned Studying AI Collusion](https://mahletm-777.github.io/#blog)** — Takeaways from the Apart Research sprint.
-- **[Notes on Evaluating LLM Agents](https://mahletm-777.github.io/#blog)** — Practical lessons on building reliable evaluations.
-
-## Highlights
-
-- **Current role:** LLM / Agentic AI Evaluator, Scale AI
-- **Education:** PhD, Materials Science & Engineering — [University]
-- **AI Safety training:** BlueDot Impact — Technical AI Safety
-- **Research sprint:** Apart Research — AI Collusion
-- **Tools:** Python, PyTorch, scikit-learn, pandas
-
-## Get in touch
-
-- Email: `your.email@example.com`
-- [GitHub](https://github.com/your-username)
-- [LinkedIn](https://www.linkedin.com/in/your-profile)
-- [Google Scholar](https://scholar.google.com/) 
-
-<div align="center">
-
-[View the complete interactive portfolio →](https://mahletm-777.github.io/)
-
-</div>
-
-## Repository
-
-This portfolio uses plain HTML, CSS, and vanilla JavaScript with no build step. It is automatically deployed to GitHub Pages from the `main` branch.
+[LinkedIn](https://www.linkedin.com/in/mahlet-molla/) · [GitHub](https://github.com/mahletm-777)

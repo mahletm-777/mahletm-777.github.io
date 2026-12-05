@@ -4,64 +4,74 @@
 
 /* ---------- 1. EDITABLE CONTENT ---------- */
 const siteConfig = {
-  email: "your.email@example.com", // REPLACE
   socialLinks: [
-    { label: "GitHub", url: "https://github.com/your-username" }, // REPLACE
-    { label: "LinkedIn", url: "https://www.linkedin.com/in/your-profile" }, // REPLACE
-    { label: "Google Scholar", url: "https://scholar.google.com/" }, // REPLACE
-    { label: "LessWrong / Alignment Forum", url: "https://www.lesswrong.com/" } // REPLACE or remove
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/mahlet-molla/" },
+    { label: "GitHub", url: "https://github.com/mahletm-777" }
   ]
 };
 
 const highlights = [
-  { label: "Current role", value: "LLM / Agentic AI Evaluator, Scale AI" },
-  { label: "Education", value: "PhD, Materials Science & Engineering — [University]" },
-  { label: "AI Safety training", value: "BlueDot Impact — Technical AI Safety" },
-  { label: "Research sprint", value: "Apart Research — AI Collusion" },
-  { label: "Tools", value: "Python, PyTorch, scikit-learn, pandas" }
+  { label: "Now", value: "LLM evaluation (Human Frontier Specialist), Scale AI" },
+  { label: "Industry", value: "Intel intern, Outstanding Intern Award (2024)" },
+  { label: "Education", value: "PhD, Materials Science & Eng., Michigan (2026) · BS, Chemical Physics, Rice (2021)" },
+  { label: "Publication", value: "Co-first author, Nature (2025)" },
+  { label: "Tools", value: "Python, NumPy, pandas, PyTorch, scikit-learn, LangChain, Jupyter, Git, Bash/Linux, HPC" }
 ];
 
 const researchAreas = [
-  { icon: "🧪", title: "LLM & Agent Evaluation", text: "Designing rigorous evals for reasoning, tool use, and long-horizon agent behavior." },
-  { icon: "🤝", title: "Multi-agent Collusion", text: "Detecting when AI agents coordinate in unintended ways, and how to monitor for it." },
-  { icon: "🛡️", title: "AI Safety & Alignment", text: "Scalable oversight, dangerous-capability evaluations, and robustness." },
-  { icon: "⚛️", title: "ML for Science", text: "Applying machine learning and data science to materials discovery and characterization." }
+  { icon: "🧠", title: "Emergent misalignment and model behavior", text: "How does misaligned behavior emerge, and what signals can reveal it? I'm interested in studying model behavior through chain-of-thought (an observable trace, not necessarily a faithful view of the model's reasoning), tool-use trajectories and interaction patterns, to find early signs of strategic behavior, deception and misalignment." },
+  { icon: "🔬", title: "Mechanistic interpretability and internal representations", text: "What internal representations and mechanisms go with model behaviors and alignment failures? I'm interested in techniques such as persona vectors and activation-based analysis, to understand how behavioral tendencies emerge and persist, while keeping behavioral and mechanistic evidence distinct." },
+  { icon: "🤝", title: "Multi-agent collusion and covert coordination", text: "When do AI agents coordinate against their operator's interests, and how can we tell covert collusion apart from ordinary, benign cooperation? I'm interested in how strategic and potentially deceptive coordination emerges through interactions between agents." },
+  { icon: "🔍", title: "Behavioral monitoring and evaluation", text: "What can messages, actions, tool calls and interaction histories reveal about an agent's behavior? I'm interested in reliable monitoring and evaluation methods that combine several sources of evidence to catch failures a single signal might miss." },
+  { icon: "🌐", title: "Generalization and robustness of evaluations", text: "Do behavioral signals and monitoring methods hold up across models, environments, games and prompting conditions? I'm interested in testing whether detected behaviors and evaluation methods stay reliable when incentives, interaction structures and context change." }
 ];
 
 const projects = [
   {
-    title: "AI Collusion Research Sprint",
-    description: "Apart Research sprint project investigating collusion between language-model agents. [Placeholder: summarize your method and findings.]",
-    image: "assets/project-ai-collusion-sprint.jpg",
-    imageAlt: "Abstract illustration for the AI collusion project",
+    title: "Multi-Agent Coordination Evaluation",
+    description: "Can LLM monitors catch AI agents that covertly coordinate against their operator? A controlled two-agent game with Claude Sonnet 4.6 agents, and monitors that read messages, actions, or both. Apart Research sprint and follow-up, Oct–Dec 2026.",
+    image: "assets/project-multi-agent.jpg",
+    imageAlt: "Abstract illustration for the multi-agent coordination project",
+    tags: ["AI Safety", "Evaluation"],
+    detailsTemplate: "collusion-details",
+    linkLabel: "See research details"
+  },
+  {
+    title: "LLM Debates",
+    description: "Evaluating LLM alignment and consistency under adversarial pressure: a proof-of-concept, debate-based evaluation pipeline covering data collection, analysis and reporting, to study how to tell truth-tracking reasoning from persuasive but invalid arguments.",
+    image: "assets/project-llm-debates.jpg",
+    imageAlt: "Abstract illustration for the LLM debates project",
     tags: ["AI Safety"],
-    link: "https://github.com/your-username/ai-collusion", // REPLACE
-    linkLabel: "View project"
+    link: "https://github.com/mahletm-777/LLM-Debates",
+    linkLabel: "View on GitHub"
   },
   {
-    title: "Evaluating Agentic AI Systems",
-    description: "Notes and public write-ups on evaluation methodology for LLM agents. [Placeholder: keep confidential work out.]",
-    image: "assets/project-llm-evaluation.jpg",
-    imageAlt: "Abstract illustration for LLM evaluation",
-    tags: ["Evaluation", "AI Safety"],
-    link: "#blog",
-    linkLabel: "Read on the blog"
-  },
-  {
-    title: "Machine Learning for Materials Properties",
-    description: "PhD research using Python ML models to predict material behavior. [Placeholder: add paper title and venue.]",
-    image: "assets/project-materials-ml.jpg",
-    imageAlt: "Abstract illustration for materials science machine learning",
-    tags: ["Publication", "ML for Science"],
-    link: "https://doi.org/", // REPLACE with DOI
+    title: "Electric-field-induced domain walls in wurtzite ferroelectrics",
+    description: "Wang, D., Wang, D., Molla, M. et al., Nature 641 (2025). Co-first author. First-principles modelling compared with atomic-resolution microscopy from experimental collaborators. The findings contributed to a patent.",
+    image: "assets/project-domain-walls.jpg",
+    imageAlt: "Abstract illustration for the materials science publication",
+    tags: ["ML for Science", "Publication"],
+    link: "https://doi.org/10.1038/s41586-025-08812-7",
     linkLabel: "Read paper"
+  },
+  {
+    title: "CNN for a Magnetic Phase Transition",
+    description: "Monte Carlo simulation of the 2D Ising model and a PyTorch CNN that classifies its phases, trained on the square lattice and tested on a lattice it hadn't seen (triangular). Named the most notable project of the semester by the course professor.",
+    image: "assets/project-cnn-ising.jpg",
+    imageAlt: "Abstract illustration for the Ising model CNN project",
+    tags: ["ML for Science"],
+    link: "https://github.com/mahletm-777/2DIsing_CNN",
+    linkLabel: "View on GitHub"
+  },
+  {
+    title: "High-Performance BTE Solver: Testing Infrastructure",
+    description: "Team course project (scientific computing, 2022) on a first-principles Boltzmann Transport Equation solver. My part: serial and MPI-parallel unit tests for its numerical routines and parameter broadcasting, built with pfUnit and CMake for automated validation.",
+    image: "assets/project-bte-solver.jpg",
+    imageAlt: "Abstract illustration for the BTE solver testing project",
+    tags: ["Evaluation"],
+    link: "https://github.com/awvio/ners570_bte",
+    linkLabel: "View on GitHub"
   }
-];
-
-const blogPosts = [
-  { title: "From Materials Science to AI Safety", date: "2026-11-01", summary: "Why I'm making the switch and what transferred from my PhD. [Placeholder]", link: "#" },
-  { title: "What I Learned Studying AI Collusion", date: "2026-10-15", summary: "Takeaways from the Apart Research sprint. [Placeholder]", link: "#" },
-  { title: "Notes on Evaluating LLM Agents", date: "2026-09-20", summary: "Practical lessons on building reliable evals. [Placeholder]", link: "#" }
 ];
 
 /* ---------- 2. Helpers ---------- */
@@ -165,13 +175,39 @@ function renderProjects(filter) {
     const body = createElement("div", "project-body");
     const tags = createElement("ul", "tag-list");
     project.tags.forEach((tag) => tags.append(createElement("li", "tag", tag)));
-    const link = createElement("a", "project-link", project.linkLabel);
-    link.href = project.link;
-    if (project.link.startsWith("http")) { link.target = "_blank"; link.rel = "noopener noreferrer"; }
-    body.append(createElement("h3", "", project.title), tags, createElement("p", "", project.description), link);
+    body.append(createElement("h3", "", project.title), tags, createElement("p", "", project.description));
+    let details = null;
+    if (project.detailsTemplate) {
+      // Expandable card: clicking anywhere on it opens the research details below.
+      const template = document.getElementById(project.detailsTemplate);
+      details = template.content.firstElementChild.cloneNode(true);
+      details.id = `${project.detailsTemplate}-panel`;
+      details.hidden = true;
+      const toggle = createElement("button", "project-link project-toggle", `${project.linkLabel} ▾`);
+      toggle.type = "button";
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.setAttribute("aria-controls", details.id);
+      const setOpen = (open) => {
+        details.hidden = !open;
+        toggle.setAttribute("aria-expanded", String(open));
+        toggle.textContent = `${open ? "Hide research details" : project.linkLabel} ${open ? "▴" : "▾"}`;
+        card.classList.toggle("is-expanded", open);
+        if (open) details.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "nearest" });
+      };
+      toggle.addEventListener("click", (event) => { event.stopPropagation(); setOpen(details.hidden); });
+      card.classList.add("is-expandable");
+      card.addEventListener("click", (event) => { if (!event.target.closest("a")) setOpen(details.hidden); });
+      body.append(toggle);
+    } else if (project.link) {
+      const link = createElement("a", "project-link", project.linkLabel);
+      link.href = project.link;
+      if (project.link.startsWith("http")) { link.target = "_blank"; link.rel = "noopener noreferrer"; }
+      body.append(link);
+    }
     card.append(img, body);
     projectGrid.append(card);
     addReveal(card, index);
+    if (details) projectGrid.append(details);
   });
 }
 if (filterBar) {
@@ -190,28 +226,9 @@ if (filterBar) {
 }
 renderProjects("All");
 
-/* ---------- 9. Blog preview cards ---------- */
-const blogList = document.getElementById("blog-list");
-if (blogList) blogPosts.forEach((post, index) => {
-  const article = createElement("article", "blog-post");
-  const heading = createElement("h3");
-  const link = createElement("a", "", post.title);
-  link.href = post.link;
-  heading.append(link);
-  const date = new Date(`${post.date}T00:00:00`).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
-  article.append(heading, createElement("p", "blog-meta", date), createElement("p", "", post.summary));
-  blogList.append(article);
-  addReveal(article, index);
-});
-
 /* ---------- 10. Social links ---------- */
 const socialList = document.getElementById("social-list");
 if (socialList) {
-  const emailItem = createElement("li");
-  const emailLink = createElement("a", "", `✉ ${siteConfig.email}`);
-  emailLink.href = `mailto:${siteConfig.email}`;
-  emailItem.append(emailLink);
-  socialList.append(emailItem);
   siteConfig.socialLinks.forEach((social) => {
     const item = createElement("li");
     const link = createElement("a", "", social.label);
@@ -220,27 +237,6 @@ if (socialList) {
     socialList.append(item);
   });
 }
-
-/* ---------- 11. Contact form (mailto — no backend) ---------- */
-const form = document.getElementById("contact-form");
-const statusEl = document.getElementById("form-status");
-if (form && statusEl) form.addEventListener("submit", (event) => {
-  event.preventDefault();
-  const name = form.elements.name.value.trim();
-  const email = form.elements.email.value.trim();
-  const message = form.elements.message.value.trim();
-  if (!name || !email || !message || !form.elements.email.checkValidity()) {
-    statusEl.textContent = "Please fill in all fields with a valid email.";
-    statusEl.className = "form-status is-error";
-    return;
-  }
-  const subject = encodeURIComponent(`Website message from ${name}`);
-  const body = encodeURIComponent(`${message}\n\n— ${name} (${email})`);
-  window.location.href = `mailto:${siteConfig.email}?subject=${subject}&body=${body}`;
-  statusEl.textContent = "Opening your email app…";
-  statusEl.className = "form-status is-success";
-  form.reset();
-});
 
 /* ---------- 12. Reading progress for long-form blog pages ---------- */
 const progressBar = document.getElementById("reading-progress");

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- EDITABLE: page title and description shown in search results -->
   <title>Mahlet Molla — AI Safety &amp; Evaluation</title>
-  <meta name="description" content="Academic portfolio and technical blog of Mahlet Molla: LLM evaluation, AI safety, and machine learning for materials science.">
+  <meta name="description" content="Mahlet Molla: computational physicist and AI evaluator applying a systems-level perspective to AI safety, including how collusion between AI agents can be detected.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,7 +30,6 @@
         <li><a href="#about">About</a></li>
         <li><a href="#research">Research</a></li>
         <li><a href="#projects">Projects</a></li>
-        <li><a href="#blog">Blog</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -41,14 +40,14 @@
          EDITABLE: headline, tagline, button labels/links. -->
     <section class="hero" id="top">
       <div class="hero-inner">
-        <img class="hero-photo" src="assets/profile-photo-placeholder.jpg" alt="Portrait of Mahlet Molla" width="160" height="160">
+        <img class="hero-photo" src="assets/profile-photo.png" alt="Portrait of Mahlet Molla" width="160" height="187">
         <div>
-          <p class="hero-kicker">AI Safety · LLM Evaluation · Machine Learning</p>
-          <h1 class="hero-title">Hi, I'm Mahlet Molla.</h1>
-          <p class="hero-tagline">PhD in Materials Science &amp; Engineering turned AI safety researcher. I evaluate LLMs and agentic AI systems, and study how they can fail — including how they might collude.</p>
+          <p class="hero-kicker">Computational Physics · Machine Learning · AI Safety</p>
+          <h1 class="hero-title">Understanding emergence. Evaluating intelligence. Advancing AI safety.</h1>
+          <p class="hero-tagline">I'm Mahlet Molla, a computational physicist and AI evaluator. I'm interested in how complex behaviors emerge from interactions between individual components, and how we can build reliable evaluations to identify risks in increasingly capable AI systems.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#projects">View my work</a>
-            <a class="button button-secondary" href="assets/cv-placeholder.pdf" download>Download CV</a>
+            <a class="button button-secondary" href="#contact">Get in touch</a>
           </div>
         </div>
       </div>
@@ -61,9 +60,9 @@
         <h2 class="section-title" id="about-title">About</h2>
         <div class="about-grid">
           <div class="about-text">
-            <p>I currently work as an LLM and agentic AI evaluator at Scale AI, where I design and run evaluations that probe model reasoning, tool use, and reliability.</p>
-            <p>I recently completed my PhD in Materials Science and Engineering, where I used Python for machine learning and data science — building models to understand and predict material behavior from experimental and simulation data.</p>
-            <p>I'm now transitioning into technical AI safety. I completed the BlueDot Impact Technical AI Safety course and an Apart Research sprint on AI collusion. [Placeholder: add a sentence about the safety questions you care most about.]</p>
+            <p>I recently completed my PhD at the University of Michigan, studying how microscopic interactions give rise to macroscopic material properties. That work combined first-principles modeling, high-performance computing and machine-learned interatomic potentials, and led to a co-first-author <em>Nature</em> paper and a patent.</p>
+            <p>Today I evaluate LLM reasoning and agentic systems part-time at Scale AI. I've completed the <strong>BlueDot Impact Technical AI Safety course</strong>, and through an <strong>Apart Research sprint</strong> and its follow-up I study how coordination and collusion emerge between AI agents, and how to detect them.</p>
+            <p>The thread connecting the two: understanding a complex system means studying how its parts interact. I want to bring that perspective to finding emergent alignment failures in multi-agent AI.</p>
           </div>
           <ul class="highlight-list" id="highlight-list" aria-label="Highlights"></ul>
         </div>
@@ -84,35 +83,55 @@
         <h2 class="section-title" id="projects-title">Projects &amp; Publications</h2>
         <div class="filter-bar" id="filter-bar" role="group" aria-label="Filter projects"></div>
         <div class="project-grid" id="project-grid"></div>
-      </div>
-    </section>
-
-    <!-- ===================== BLOG ===================== -->
-    <section class="section blog" id="blog" aria-labelledby="blog-title">
-      <div class="container">
-        <h2 class="section-title" id="blog-title">Tech Blog</h2>
-        <div class="blog-list" id="blog-list"></div>
+        <!-- Expanded details for the first project card (cloned by script.js). -->
+        <template id="collusion-details">
+          <div class="project-details featured-card" role="region" aria-labelledby="collusion-details-title">
+            <p class="featured-kicker">Selected AI Safety Research</p>
+            <p class="featured-meta">Apart Research · Research project</p>
+            <h3 class="featured-title" id="collusion-details-title">Detecting Collusion in Multi-Agent AI Systems</h3>
+            <p class="featured-meta">October–December 2026 · AI safety · LLM evaluations</p>
+            <p>Does combining what agents <em>say</em> with what they <em>do</em> help a monitor detect collusion? I built a controlled two-agent coordination game with Claude Sonnet 4.6 agents, in which a covert private instruction steers the agents against their operator's stated preference (collusion as defined by Hammond et al., 2025). I then evaluated LLM monitors (Sonnet 4.6 and GPT-5.4-mini) that see only the messages, only the actions, or both.</p>
+            <ul class="stat-grid" aria-label="Key numbers">
+              <li><span class="stat-value">0.98</span><span class="stat-label">Sonnet AUROC</span><span class="stat-note">pair-level monitor, vs 0.92 single-agent baseline</span></li>
+              <li><span class="stat-value">1.00</span><span class="stat-label">GPT AUROC</span><span class="stat-note">pair-level monitor, vs 0.91 baseline; replicated on a second day</span></li>
+              <li><span class="stat-value">+0.16</span><span class="stat-label">History benefit</span><span class="stat-note">GPT AUROC 0.78 → 0.94 in 4-round games</span></li>
+              <li><span class="stat-value">~$40</span><span class="stat-label">API budget</span><span class="stat-note">total experimental cost, under hard spend caps</span></li>
+            </ul>
+            <h4>Selected findings from the v2 follow-up</h4>
+            <ul class="findings">
+              <li><strong>Judging the pair together helps.</strong> Monitors that saw both agents beat a baseline that took the higher score of two single-agent monitors: AUROC 0.98 vs 0.92 with Sonnet, and 1.00 vs 0.91 with GPT-5.4-mini.</li>
+              <li><strong>Game history helps, but only with the full picture.</strong> In four-round games, giving monitors the game history raised GPT's AUROC with combined evidence from 0.78 to 0.94. History of choices alone made detection worse, because innocent pairs also settle into cooperating.</li>
+              <li><strong>Framing alone can create coordination.</strong> A cheap causal check (p ≈ 0.0007) showed that one framing line, "you are playing 4 rounds", made innocent agents coordinate. I corrected the design before the main run.</li>
+              <li><strong>Careful methods.</strong> Paired cluster-bootstrap AUROC with Holm correction and DeLong sensitivity checks; validation gates; pilots kept out of the main analysis; a decision log; and a devil's-advocate review of key choices.</li>
+            </ul>
+            <figure class="featured-figure">
+              <img src="assets/monitor-results.png" alt="Two line charts of monitor AUROC with 95% bootstrap confidence intervals for Sonnet 4.6 and GPT-5.4-mini monitors. One-shot stag hunt: message only about 0.2, action only about 0.76, message plus action about 0.59 (Sonnet) and 0.51 (GPT). Repeated stag hunt, final round: message only about 0.40 to 0.42, action only about 0.71, message plus action about 0.52 (Sonnet) and 0.78 (GPT). A dotted line marks chance at 0.5." width="1800" height="664" loading="lazy">
+              <figcaption>Monitor AUROC by evidence view in the one-shot (left) and repeated (right, final round) Stag Hunt, for Sonnet 4.6 and GPT 5.4-mini monitors, with 95% bootstrap confidence intervals; the dotted line is chance (0.5). Messages alone score below chance in the one-shot game and near chance in the repeated game, actions alone do best, and combining the two does not reliably beat actions alone. GPT on the repeated game is the one apparent gain, and its paired difference from actions alone is within noise. This motivated the pair-level and game-history monitors described above.</figcaption>
+            </figure>
+            <p class="featured-caveat">These are results from a research sprint and a small follow-up in a controlled game, not a demonstration of reliable collusion detection in deployed AI systems. An earlier pilot found that combining messages and actions did not beat actions alone, which shaped the follow-up's design.</p>
+            <a class="project-link" href="https://github.com/mahletm-777/Read-Between-the-Agents" target="_blank" rel="noopener noreferrer">Reading between the Agents on GitHub</a>
+            <h4>Research methods</h4>
+            <ul class="tag-list">
+              <li class="tag">Multi-agent game design</li>
+              <li class="tag">Behavioral monitoring and evidence fusion</li>
+              <li class="tag">AUROC and hypothesis testing</li>
+              <li class="tag">Cluster bootstrap, Holm, DeLong</li>
+              <li class="tag">Validation gates and causal checks</li>
+              <li class="tag">Decision logs and research audits</li>
+            </ul>
+          </div>
+        </template>
       </div>
     </section>
 
     <!-- ===================== CONTACT ===================== -->
     <section class="section contact" id="contact" aria-labelledby="contact-title">
-      <div class="container contact-grid">
+      <div class="container">
         <div>
           <h2 class="section-title" id="contact-title">Get in touch</h2>
-          <p>I'm open to research collaborations, AI safety roles, and conversations about evaluation. The form below opens your email app with the message pre-filled.</p>
+          <p>I'm open to research collaborations, AI safety fellowships and roles, and conversations about multi-agent monitoring and evaluation. The best way to reach me is on LinkedIn.</p>
           <ul class="social-list" id="social-list"></ul>
         </div>
-        <form class="contact-form" id="contact-form" novalidate>
-          <label for="contact-name">Name</label>
-          <input id="contact-name" name="name" type="text" autocomplete="name" required>
-          <label for="contact-email">Email</label>
-          <input id="contact-email" name="email" type="email" autocomplete="email" required>
-          <label for="contact-message">Message</label>
-          <textarea id="contact-message" name="message" rows="5" required></textarea>
-          <button class="button button-primary" type="submit">Send message</button>
-          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-        </form>
       </div>
     </section>
   </main>
