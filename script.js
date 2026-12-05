@@ -12,10 +12,9 @@ const siteConfig = {
 
 const highlights = [
   { label: "Now", value: "LLM evaluation (Human Frontier Specialist), Scale AI" },
-  { label: "Industry", value: "Intel, Logic Technology Development intern (Outstanding Intern Award, 2024)" },
-  { label: "Education", value: "PhD, Materials Science & Engineering, University of Michigan (2026) · BS, Chemical Physics, Rice University (2021)" },
+  { label: "Industry", value: "Intel intern, Outstanding Intern Award (2024)" },
+  { label: "Education", value: "PhD, Materials Science & Eng., Michigan (2026) · BS, Chemical Physics, Rice (2021)" },
   { label: "Publication", value: "Co-first author, Nature (2025)" },
-  { label: "AI safety", value: "BlueDot Impact Technical AI Safety · Apart Research sprint on collusion" },
   { label: "Tools", value: "Python, PyTorch, pandas, scikit-learn, Inspect, HPC, LAMMPS, VASP" }
 ];
 
