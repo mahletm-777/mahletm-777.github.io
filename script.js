@@ -12,6 +12,7 @@ const siteConfig = {
 
 const highlights = [
   { label: "Now", value: "LLM evaluation (Human Frontier Specialist), Scale AI" },
+  { label: "Industry", value: "Intel, Logic Technology Development intern (Outstanding Intern Award, 2024)" },
   { label: "Education", value: "PhD, Materials Science & Engineering, University of Michigan (2026) · BS, Chemical Physics, Rice University (2021)" },
   { label: "Publication", value: "Co-first author, Nature (2025)" },
   { label: "AI safety", value: "BlueDot Impact Technical AI Safety · Apart Research sprint on collusion" },
@@ -26,13 +27,6 @@ const researchAreas = [
 ];
 
 const projects = [
-  {
-    title: "AI Collusion Monitoring (Apart Research sprint + follow-up, Oct–Dec 2026)",
-    description: "A two-agent game (Claude Sonnet 4.6) where a hidden instruction pushes agents against their operator's stated preference, plus LLM monitors that see messages, actions, or both. Monitors that judge the pair together beat the best single-agent monitor (AUROC 0.98 vs 0.92). A cheap causal check also caught a framing line that made innocent agents coordinate, so the design was fixed before the main run. Ongoing work; about $40 in total API cost.",
-    image: "assets/project-ai-collusion-sprint.jpg",
-    imageAlt: "Abstract illustration for the AI collusion project",
-    tags: ["AI Safety"]
-  },
   {
     title: "Electric-field-induced domain walls in wurtzite ferroelectrics",
     description: "Wang, D., Wang, D., Molla, M. et al., Nature 641 (2025). Co-first author. First-principles modelling compared with atomic-resolution microscopy from experimental collaborators. The findings contributed to a patent.",

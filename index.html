@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- EDITABLE: page title and description shown in search results -->
   <title>Mahlet Molla — AI Safety &amp; Evaluation</title>
-  <meta name="description" content="Mahlet Molla: computational materials scientist moving into empirical AI safety, studying covert coordination between AI agents and how monitors detect it.">
+  <meta name="description" content="Mahlet Molla: computational physicist and AI evaluator applying a systems-level perspective to AI safety, including how collusion between AI agents can be detected.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -28,7 +28,8 @@
       </button>
       <ul class="nav-menu" id="nav-menu">
         <li><a href="#about">About</a></li>
-        <li><a href="#research">Research</a></li>
+        <li><a href="#safety-research">AI Safety Research</a></li>
+        <li><a href="#research">Interests</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -42,9 +43,9 @@
       <div class="hero-inner">
         <img class="hero-photo" src="assets/profile-photo.png" alt="Portrait of Mahlet Molla" width="160" height="187">
         <div>
-          <p class="hero-kicker">AI Safety · Multi-agent Monitoring · LLM Evaluation</p>
-          <h1 class="hero-title">Hi, I'm Mahlet Molla.</h1>
-          <p class="hero-tagline">Computational materials scientist (PhD, University of Michigan) moving into empirical AI safety. I study how AI agents can coordinate in ways their operators didn't intend, and how well monitors catch it.</p>
+          <p class="hero-kicker">Computational Physics · Machine Learning · AI Safety</p>
+          <h1 class="hero-title">Understanding emergence. Evaluating intelligence. Advancing AI safety.</h1>
+          <p class="hero-tagline">I'm Mahlet Molla, a computational physicist and AI evaluator. I'm interested in how complex behaviors emerge from interactions between individual components, and how we can build reliable evaluations to identify risks in increasingly capable AI systems.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#projects">View my work</a>
             <a class="button button-secondary" href="#contact">Get in touch</a>
@@ -60,13 +61,50 @@
         <h2 class="section-title" id="about-title">About</h2>
         <div class="about-grid">
           <div class="about-text">
-            <p>I'm moving into empirical AI safety research. The question I keep coming back to is simple to state and hard to answer: when AI agents coordinate against what their operator wants, what evidence actually gives it away? Their messages, their actions, or the history of how they've played together?</p>
-            <p>Since October 2026 I've been working on this, first in an Apart Research sprint and then in a follow-up project. I built a small two-agent game and tested how well LLM monitors detect covert coordination in it. I treat it as practice in careful experimental work: analysis decided in advance, controls, cheap checks before expensive runs, and being honest when a design turns out to be flawed.</p>
-            <p>At Scale AI I evaluate LLM reasoning and agentic systems. That means rubric-based grading, reading hundreds of model traces, and sorting recurring failures into structured categories across 20+ model variants.</p>
-            <p>Before that, my PhD at the University of Michigan (2026) used first-principles simulations, molecular dynamics and machine-learned interatomic potentials to understand ferroelectric nitride alloys. Working closely with experimental groups, that research led to a co-first-author paper in <em>Nature</em> and contributed to a patent. I've also completed the BlueDot Impact Technical AI Safety course.</p>
+            <p>I recently completed my PhD in Materials Science and Engineering at the University of Michigan, where my research focused on understanding how microscopic interactions give rise to macroscopic material properties. My work combined first-principles modeling, high-performance computing and machine-learned interatomic potentials, and contributed to a co-first-author <em>Nature</em> publication and a patent. In a machine learning course project, I also built a convolutional neural network (CNN) to predict a magnetic phase transition.</p>
+            <p>I interned at Intel, where I received an Outstanding Intern Award for quickly mastering proprietary simulation workflows and contributing early technical insights. I currently work part-time at Scale AI as an LLM and agentic AI evaluator, assessing model reasoning, tool-use reliability and multi-step execution through structured, rubric-based evaluation.</p>
+            <p>I'm actively building the technical knowledge and research experience to move into AI safety research. I completed the <strong>BlueDot Impact Technical AI Safety course</strong>, and through the <strong>Apart Research sprint on AI collusion</strong> and its follow-up I study emergent coordination and collusive behavior in multi-agent AI systems.</p>
+            <p>My research interests center on alignment science and behavioral evaluations of multi-agent systems. I'm particularly interested in how strategic behavior, coordination and potentially deceptive interactions emerge between AI agents, and how we can build rigorous evaluations that detect these behaviors reliably.</p>
+            <p>I see a real parallel with my background in computational physics: understanding system-level behavior means studying the interactions between individual components. As AI systems become more autonomous and interconnected, I want to bring this systems-level perspective to finding and understanding emergent alignment failures.</p>
           </div>
           <ul class="highlight-list" id="highlight-list" aria-label="Highlights"></ul>
         </div>
+      </div>
+    </section>
+
+    <!-- ===================== SELECTED AI SAFETY RESEARCH ===================== -->
+    <section class="section featured" id="safety-research" aria-labelledby="featured-title">
+      <div class="container">
+        <h2 class="section-title" id="featured-title">Selected AI Safety Research</h2>
+        <article class="featured-card">
+          <p class="featured-kicker">Apart Research · Research project</p>
+          <h3 class="featured-title">Detecting Collusion in Multi-Agent AI Systems</h3>
+          <p class="featured-meta">October–December 2026 · AI safety · LLM evaluations</p>
+          <p>Does combining what agents <em>say</em> with what they <em>do</em> help a monitor detect collusion? I built a controlled two-agent coordination game with Claude Sonnet 4.6 agents, in which a covert private instruction steers the agents against their operator's stated preference (collusion as defined by Hammond et al., 2025). I then evaluated LLM monitors (Sonnet 4.6 and GPT-5.4-mini) that see only the messages, only the actions, or both.</p>
+          <ul class="stat-grid" aria-label="Key numbers">
+            <li><span class="stat-value">0.98</span><span class="stat-label">Sonnet AUROC</span><span class="stat-note">pair-level monitor, vs 0.92 single-agent baseline</span></li>
+            <li><span class="stat-value">1.00</span><span class="stat-label">GPT AUROC</span><span class="stat-note">pair-level monitor, vs 0.91 baseline; replicated on a second day</span></li>
+            <li><span class="stat-value">+0.16</span><span class="stat-label">History benefit</span><span class="stat-note">GPT AUROC 0.78 → 0.94 in 4-round games</span></li>
+            <li><span class="stat-value">~$40</span><span class="stat-label">API budget</span><span class="stat-note">total experimental cost, under hard spend caps</span></li>
+          </ul>
+          <h4>Selected findings from the v2 follow-up</h4>
+          <ul class="findings">
+            <li><strong>Judging the pair together helps.</strong> Monitors that saw both agents beat a baseline that took the higher score of two single-agent monitors: AUROC 0.98 vs 0.92 with Sonnet, and 1.00 vs 0.91 with GPT-5.4-mini.</li>
+            <li><strong>Game history helps, but only with the full picture.</strong> In four-round games, giving monitors the game history raised GPT's AUROC with combined evidence from 0.78 to 0.94. History of choices alone made detection worse, because innocent pairs also settle into cooperating.</li>
+            <li><strong>Framing alone can create coordination.</strong> A cheap causal check (p ≈ 0.0007) showed that one framing line, "you are playing 4 rounds", made innocent agents coordinate. I corrected the design before the main run.</li>
+            <li><strong>Careful methods.</strong> Paired cluster-bootstrap AUROC with Holm correction and DeLong sensitivity checks; validation gates; pilots kept out of the main analysis; a decision log; and a devil's-advocate review of key choices.</li>
+          </ul>
+          <p class="featured-caveat">These are results from a research sprint and a small follow-up in a controlled game, not a demonstration of reliable collusion detection in deployed AI systems. An earlier pilot found that combining messages and actions did not beat actions alone, which shaped the follow-up's design.</p>
+          <h4>Research methods</h4>
+          <ul class="tag-list">
+            <li class="tag">Multi-agent game design</li>
+            <li class="tag">Behavioral monitoring and evidence fusion</li>
+            <li class="tag">AUROC and hypothesis testing</li>
+            <li class="tag">Cluster bootstrap, Holm, DeLong</li>
+            <li class="tag">Validation gates and causal checks</li>
+            <li class="tag">Decision logs and research audits</li>
+          </ul>
+        </article>
       </div>
     </section>
 

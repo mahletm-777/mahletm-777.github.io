@@ -2,9 +2,9 @@
 
 # Mahlet Molla
 
-**AI Safety · Multi-agent Monitoring · LLM Evaluation**
+**Computational Physics · Machine Learning · AI Safety**
 
-_Computational materials scientist (PhD, University of Michigan) moving into empirical AI safety_
+_Understanding emergence. Evaluating intelligence. Advancing AI safety._
 
 [![Visit portfolio](https://img.shields.io/badge/Visit_Portfolio-mahletm--777.github.io-5c7955?style=for-the-badge)](https://mahletm-777.github.io/)
 
@@ -31,7 +31,7 @@ My PhD at the University of Michigan (2026) used first-principles simulations, m
 
 | Project | Focus |
 | --- | --- |
-| AI Collusion Monitoring (Apart Research sprint + follow-up, Oct–Dec 2026) | AI Safety |
+| Detecting Collusion in Multi-Agent AI Systems (Apart Research sprint + follow-up, Oct–Dec 2026): pair-level monitors AUROC 0.98 vs 0.92 single-agent baseline (Sonnet) | AI Safety |
 | [Electric-field-induced domain walls in wurtzite ferroelectrics](https://doi.org/10.1038/s41586-025-08812-7), *Nature* (2025), co-first author | Publication |
 | Machine-learned interatomic potentials (MACE) | ML for Science |
 | Deep learning for a magnetic phase transition | ML for Science |
