@@ -27,27 +27,40 @@ const researchAreas = [
 
 const projects = [
   {
+    title: "Multi-Agent Coordination Evaluation",
+    description: "Can LLM monitors catch AI agents that covertly coordinate against their operator? A controlled two-agent game with Claude Sonnet 4.6 agents, and monitors that read messages, actions, or both. Apart Research sprint and follow-up, Oct–Dec 2026.",
+    image: "assets/project-ai-collusion-sprint.jpg",
+    imageAlt: "Abstract illustration for the multi-agent coordination project",
+    tags: ["AI Safety", "Evaluation"],
+    detailsTemplate: "collusion-details",
+    linkLabel: "See research details"
+  },
+  {
+    title: "LLM Debates",
+    description: "Evaluating LLM alignment and consistency under adversarial pressure: a proof-of-concept, debate-based evaluation pipeline covering data collection, analysis and reporting, to study how to tell truth-tracking reasoning from persuasive but invalid arguments.",
+    image: "assets/project-llm-evaluation.jpg",
+    imageAlt: "Abstract illustration for the LLM debates project",
+    tags: ["AI Safety"],
+    link: "https://github.com/mahletm-777/LLM-Debates",
+    linkLabel: "View on GitHub"
+  },
+  {
     title: "Electric-field-induced domain walls in wurtzite ferroelectrics",
     description: "Wang, D., Wang, D., Molla, M. et al., Nature 641 (2025). Co-first author. First-principles modelling compared with atomic-resolution microscopy from experimental collaborators. The findings contributed to a patent.",
     image: "assets/project-materials-ml.jpg",
     imageAlt: "Abstract illustration for the materials science publication",
-    tags: ["Publication", "ML for Science"],
+    tags: ["ML for Science", "Publication"],
     link: "https://doi.org/10.1038/s41586-025-08812-7",
     linkLabel: "Read paper"
   },
   {
-    title: "Machine-learned interatomic potentials (2025–2026)",
-    description: "Trained MACE graph neural network potentials on first-principles data and checked their energy, force and stress errors across distinct physical regimes. Ran them at scale on HPC clusters, finding and fixing memory and communication bottlenecks.",
-    image: "assets/project-llm-evaluation.jpg",
-    imageAlt: "Abstract illustration for machine-learned interatomic potentials",
-    tags: ["ML for Science"]
-  },
-  {
-    title: "Deep learning for a magnetic phase transition (2023)",
-    description: "Trained a PyTorch CNN on Monte Carlo Ising-model data, then tested whether it still worked on a lattice it hadn't seen in training (triangular). Named the most notable project of the semester by the course professor.",
+    title: "CNN for a Magnetic Phase Transition",
+    description: "Monte Carlo simulation of the 2D Ising model and a PyTorch CNN that classifies its phases, trained on the square lattice and tested on a lattice it hadn't seen (triangular). Named the most notable project of the semester by the course professor.",
     image: "assets/project-materials-ml.jpg",
-    imageAlt: "Abstract illustration for the phase-transition project",
-    tags: ["ML for Science"]
+    imageAlt: "Abstract illustration for the Ising model CNN project",
+    tags: ["ML for Science"],
+    link: "https://github.com/mahletm-777/2DIsing_CNN",
+    linkLabel: "View on GitHub"
   }
 ];
 
@@ -153,7 +166,29 @@ function renderProjects(filter) {
     const tags = createElement("ul", "tag-list");
     project.tags.forEach((tag) => tags.append(createElement("li", "tag", tag)));
     body.append(createElement("h3", "", project.title), tags, createElement("p", "", project.description));
-    if (project.link) {
+    let details = null;
+    if (project.detailsTemplate) {
+      // Expandable card: clicking anywhere on it opens the research details below.
+      const template = document.getElementById(project.detailsTemplate);
+      details = template.content.firstElementChild.cloneNode(true);
+      details.id = `${project.detailsTemplate}-panel`;
+      details.hidden = true;
+      const toggle = createElement("button", "project-link project-toggle", `${project.linkLabel} ▾`);
+      toggle.type = "button";
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.setAttribute("aria-controls", details.id);
+      const setOpen = (open) => {
+        details.hidden = !open;
+        toggle.setAttribute("aria-expanded", String(open));
+        toggle.textContent = `${open ? "Hide research details" : project.linkLabel} ${open ? "▴" : "▾"}`;
+        card.classList.toggle("is-expanded", open);
+        if (open) details.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "nearest" });
+      };
+      toggle.addEventListener("click", (event) => { event.stopPropagation(); setOpen(details.hidden); });
+      card.classList.add("is-expandable");
+      card.addEventListener("click", (event) => { if (!event.target.closest("a")) setOpen(details.hidden); });
+      body.append(toggle);
+    } else if (project.link) {
       const link = createElement("a", "project-link", project.linkLabel);
       link.href = project.link;
       if (project.link.startsWith("http")) { link.target = "_blank"; link.rel = "noopener noreferrer"; }
@@ -162,6 +197,7 @@ function renderProjects(filter) {
     card.append(img, body);
     projectGrid.append(card);
     addReveal(card, index);
+    if (details) projectGrid.append(details);
   });
 }
 if (filterBar) {

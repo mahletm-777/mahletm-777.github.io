@@ -31,10 +31,10 @@ My PhD at the University of Michigan (2026) used first-principles simulations, m
 
 | Project | Focus |
 | --- | --- |
-| Detecting Collusion in Multi-Agent AI Systems (Apart Research sprint + follow-up, Oct–Dec 2026): pair-level monitors AUROC 0.98 vs 0.92 single-agent baseline (Sonnet) | AI Safety |
-| [Electric-field-induced domain walls in wurtzite ferroelectrics](https://doi.org/10.1038/s41586-025-08812-7), *Nature* (2025), co-first author | Publication |
-| Machine-learned interatomic potentials (MACE) | ML for Science |
-| Deep learning for a magnetic phase transition | ML for Science |
+| [Multi-Agent Coordination Evaluation](https://github.com/mahletm-777/Read-Between-the-Agents): Apart Research sprint + follow-up, Oct–Dec 2026 | AI Safety · Evaluation |
+| [LLM Debates](https://github.com/mahletm-777/LLM-Debates) | AI Safety |
+| [Electric-field-induced domain walls in wurtzite ferroelectrics](https://doi.org/10.1038/s41586-025-08812-7), *Nature* (2025), co-first author | ML for Science · Publication |
+| [CNN for a Magnetic Phase Transition](https://github.com/mahletm-777/2DIsing_CNN) | ML for Science |
 
 ## Contact
 

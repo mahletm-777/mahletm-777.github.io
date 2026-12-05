@@ -101,6 +101,11 @@ body:has(.blog-article) .reading-progress { display: block; }
 .research-icon { font-size: 1.8rem; }
 
 /* ---------- 8b. Featured research ---------- */
+.project-details { grid-column: 1 / -1; }
+.project-toggle { background: none; border: 0; padding: 0; font: inherit; font-weight: 600; color: var(--accent-dark); cursor: pointer; }
+.project-toggle::after { content: none !important; }
+.project-card.is-expandable { cursor: pointer; }
+.project-card.is-expanded { border-color: var(--accent); }
 .featured-card { background: var(--bg-card); border: 1px solid var(--border); border-top: 4px solid var(--accent); border-radius: var(--radius); padding: 2rem; box-shadow: var(--shadow-card); }
 .featured-kicker { color: var(--accent-dark); font-weight: 600; letter-spacing: .06em; text-transform: uppercase; font-size: .8rem; margin: 0; }
 .featured-title { font-size: clamp(1.35rem, 2.6vw, 1.8rem); margin: .3rem 0 .2rem; }

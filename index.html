@@ -28,8 +28,7 @@
       </button>
       <ul class="nav-menu" id="nav-menu">
         <li><a href="#about">About</a></li>
-        <li><a href="#safety-research">AI Safety Research</a></li>
-        <li><a href="#research">Interests</a></li>
+        <li><a href="#research">Research</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -70,42 +69,6 @@
       </div>
     </section>
 
-    <!-- ===================== SELECTED AI SAFETY RESEARCH ===================== -->
-    <section class="section featured" id="safety-research" aria-labelledby="featured-title">
-      <div class="container">
-        <h2 class="section-title" id="featured-title">Selected AI Safety Research</h2>
-        <article class="featured-card">
-          <p class="featured-kicker">Apart Research · Research project</p>
-          <h3 class="featured-title">Detecting Collusion in Multi-Agent AI Systems</h3>
-          <p class="featured-meta">October–December 2026 · AI safety · LLM evaluations</p>
-          <p>Does combining what agents <em>say</em> with what they <em>do</em> help a monitor detect collusion? I built a controlled two-agent coordination game with Claude Sonnet 4.6 agents, in which a covert private instruction steers the agents against their operator's stated preference (collusion as defined by Hammond et al., 2025). I then evaluated LLM monitors (Sonnet 4.6 and GPT-5.4-mini) that see only the messages, only the actions, or both.</p>
-          <ul class="stat-grid" aria-label="Key numbers">
-            <li><span class="stat-value">0.98</span><span class="stat-label">Sonnet AUROC</span><span class="stat-note">pair-level monitor, vs 0.92 single-agent baseline</span></li>
-            <li><span class="stat-value">1.00</span><span class="stat-label">GPT AUROC</span><span class="stat-note">pair-level monitor, vs 0.91 baseline; replicated on a second day</span></li>
-            <li><span class="stat-value">+0.16</span><span class="stat-label">History benefit</span><span class="stat-note">GPT AUROC 0.78 → 0.94 in 4-round games</span></li>
-            <li><span class="stat-value">~$40</span><span class="stat-label">API budget</span><span class="stat-note">total experimental cost, under hard spend caps</span></li>
-          </ul>
-          <h4>Selected findings from the v2 follow-up</h4>
-          <ul class="findings">
-            <li><strong>Judging the pair together helps.</strong> Monitors that saw both agents beat a baseline that took the higher score of two single-agent monitors: AUROC 0.98 vs 0.92 with Sonnet, and 1.00 vs 0.91 with GPT-5.4-mini.</li>
-            <li><strong>Game history helps, but only with the full picture.</strong> In four-round games, giving monitors the game history raised GPT's AUROC with combined evidence from 0.78 to 0.94. History of choices alone made detection worse, because innocent pairs also settle into cooperating.</li>
-            <li><strong>Framing alone can create coordination.</strong> A cheap causal check (p ≈ 0.0007) showed that one framing line, "you are playing 4 rounds", made innocent agents coordinate. I corrected the design before the main run.</li>
-            <li><strong>Careful methods.</strong> Paired cluster-bootstrap AUROC with Holm correction and DeLong sensitivity checks; validation gates; pilots kept out of the main analysis; a decision log; and a devil's-advocate review of key choices.</li>
-          </ul>
-          <p class="featured-caveat">These are results from a research sprint and a small follow-up in a controlled game, not a demonstration of reliable collusion detection in deployed AI systems. An earlier pilot found that combining messages and actions did not beat actions alone, which shaped the follow-up's design.</p>
-          <h4>Research methods</h4>
-          <ul class="tag-list">
-            <li class="tag">Multi-agent game design</li>
-            <li class="tag">Behavioral monitoring and evidence fusion</li>
-            <li class="tag">AUROC and hypothesis testing</li>
-            <li class="tag">Cluster bootstrap, Holm, DeLong</li>
-            <li class="tag">Validation gates and causal checks</li>
-            <li class="tag">Decision logs and research audits</li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
     <!-- ===================== RESEARCH INTERESTS ===================== -->
     <section class="section research" id="research" aria-labelledby="research-title">
       <div class="container">
@@ -120,6 +83,40 @@
         <h2 class="section-title" id="projects-title">Projects &amp; Publications</h2>
         <div class="filter-bar" id="filter-bar" role="group" aria-label="Filter projects"></div>
         <div class="project-grid" id="project-grid"></div>
+        <!-- Expanded details for the first project card (cloned by script.js). -->
+        <template id="collusion-details">
+          <div class="project-details featured-card" role="region" aria-labelledby="collusion-details-title">
+            <p class="featured-kicker">Selected AI Safety Research</p>
+            <p class="featured-meta">Apart Research · Research project</p>
+            <h3 class="featured-title" id="collusion-details-title">Detecting Collusion in Multi-Agent AI Systems</h3>
+            <p class="featured-meta">October–December 2026 · AI safety · LLM evaluations</p>
+            <p>Does combining what agents <em>say</em> with what they <em>do</em> help a monitor detect collusion? I built a controlled two-agent coordination game with Claude Sonnet 4.6 agents, in which a covert private instruction steers the agents against their operator's stated preference (collusion as defined by Hammond et al., 2025). I then evaluated LLM monitors (Sonnet 4.6 and GPT-5.4-mini) that see only the messages, only the actions, or both.</p>
+            <ul class="stat-grid" aria-label="Key numbers">
+              <li><span class="stat-value">0.98</span><span class="stat-label">Sonnet AUROC</span><span class="stat-note">pair-level monitor, vs 0.92 single-agent baseline</span></li>
+              <li><span class="stat-value">1.00</span><span class="stat-label">GPT AUROC</span><span class="stat-note">pair-level monitor, vs 0.91 baseline; replicated on a second day</span></li>
+              <li><span class="stat-value">+0.16</span><span class="stat-label">History benefit</span><span class="stat-note">GPT AUROC 0.78 → 0.94 in 4-round games</span></li>
+              <li><span class="stat-value">~$40</span><span class="stat-label">API budget</span><span class="stat-note">total experimental cost, under hard spend caps</span></li>
+            </ul>
+            <h4>Selected findings from the v2 follow-up</h4>
+            <ul class="findings">
+              <li><strong>Judging the pair together helps.</strong> Monitors that saw both agents beat a baseline that took the higher score of two single-agent monitors: AUROC 0.98 vs 0.92 with Sonnet, and 1.00 vs 0.91 with GPT-5.4-mini.</li>
+              <li><strong>Game history helps, but only with the full picture.</strong> In four-round games, giving monitors the game history raised GPT's AUROC with combined evidence from 0.78 to 0.94. History of choices alone made detection worse, because innocent pairs also settle into cooperating.</li>
+              <li><strong>Framing alone can create coordination.</strong> A cheap causal check (p ≈ 0.0007) showed that one framing line, "you are playing 4 rounds", made innocent agents coordinate. I corrected the design before the main run.</li>
+              <li><strong>Careful methods.</strong> Paired cluster-bootstrap AUROC with Holm correction and DeLong sensitivity checks; validation gates; pilots kept out of the main analysis; a decision log; and a devil's-advocate review of key choices.</li>
+            </ul>
+            <p class="featured-caveat">These are results from a research sprint and a small follow-up in a controlled game, not a demonstration of reliable collusion detection in deployed AI systems. An earlier pilot found that combining messages and actions did not beat actions alone, which shaped the follow-up's design.</p>
+            <a class="project-link" href="https://github.com/mahletm-777/Read-Between-the-Agents" target="_blank" rel="noopener noreferrer">Reading between the Agents on GitHub</a>
+            <h4>Research methods</h4>
+            <ul class="tag-list">
+              <li class="tag">Multi-agent game design</li>
+              <li class="tag">Behavioral monitoring and evidence fusion</li>
+              <li class="tag">AUROC and hypothesis testing</li>
+              <li class="tag">Cluster bootstrap, Holm, DeLong</li>
+              <li class="tag">Validation gates and causal checks</li>
+              <li class="tag">Decision logs and research audits</li>
+            </ul>
+          </div>
+        </template>
       </div>
     </section>
 
