@@ -12,16 +12,16 @@ const siteConfig = {
 
 const highlights = [
   { label: "Now", value: "LLM evaluation (Human Frontier Specialist), Scale AI" },
-  { label: "Industry", value: "Intel intern, Outstanding Intern Award (2024)" },
   { label: "Education", value: "PhD, Materials Science & Eng., Michigan (2026) · BS, Chemical Physics, Rice (2021)" },
-  { label: "Publication", value: "Co-first author, Nature (2025)" },
+  { label: "Honors and Awards", value: "Co-first author, Nature | Patent Contribution (2025) · Outstanding Intern Award, Intel (2024) · Rackham Merit Fellow (2021)" },
   { label: "Tools", value: "Python, NumPy, pandas, PyTorch, scikit-learn, LangChain, Jupyter, Git, Bash/Linux, HPC" }
 ];
 
 const researchAreas = [
+  { icon: "🤝", title: "Multi-agent collusion and covert coordination", text: "When do AI agents coordinate against their operator's interests, and how can we tell covert collusion apart from ordinary, benign cooperation? I'm interested in how strategic and potentially deceptive coordination emerges through interactions between agents." },
   { icon: "🧠", title: "Emergent misalignment and model behavior", text: "How does misaligned behavior emerge, and what signals can reveal it? I'm interested in studying model behavior through chain-of-thought (an observable trace, not necessarily a faithful view of the model's reasoning), tool-use trajectories and interaction patterns, to find early signs of strategic behavior, deception and misalignment." },
   { icon: "🔬", title: "Mechanistic interpretability and internal representations", text: "What internal representations and mechanisms go with model behaviors and alignment failures? I'm interested in techniques such as persona vectors and activation-based analysis, to understand how behavioral tendencies emerge and persist, while keeping behavioral and mechanistic evidence distinct." },
-  { icon: "🤝", title: "Multi-agent collusion and covert coordination", text: "When do AI agents coordinate against their operator's interests, and how can we tell covert collusion apart from ordinary, benign cooperation? I'm interested in how strategic and potentially deceptive coordination emerges through interactions between agents." },
+  
   { icon: "🔍", title: "Behavioral monitoring and evaluation", text: "What can messages, actions, tool calls and interaction histories reveal about an agent's behavior? I'm interested in reliable monitoring and evaluation methods that combine several sources of evidence to catch failures a single signal might miss." },
   { icon: "🌐", title: "Generalization and robustness of evaluations", text: "Do behavioral signals and monitoring methods hold up across models, environments, games and prompting conditions? I'm interested in testing whether detected behaviors and evaluation methods stay reliable when incentives, interaction structures and context change." }
 ];
@@ -37,7 +37,7 @@ const projects = [
     linkLabel: "See research details"
   },
   {
-    title: "LLM Debates",
+    title: "LLM Debate-Based Oversight Evaluation",
     description: "Evaluating LLM alignment and consistency under adversarial pressure: a proof-of-concept, debate-based evaluation pipeline covering data collection, analysis and reporting, to study how to tell truth-tracking reasoning from persuasive but invalid arguments.",
     image: "assets/project-llm-debates.jpg",
     imageAlt: "Abstract illustration for the LLM debates project",
@@ -46,8 +46,8 @@ const projects = [
     linkLabel: "View on GitHub"
   },
   {
-    title: "Electric-field-induced domain walls in wurtzite ferroelectrics",
-    description: "Wang, D., Wang, D., Molla, M. et al., Nature 641 (2025). Co-first author. First-principles modelling compared with atomic-resolution microscopy from experimental collaborators. The findings contributed to a patent.",
+    title: "Uncovering New Mechanisms in Semiconductor Research",
+    description: "Co-led an interdisciplinary research project that uncovered a previously unexplored physical mechanism in a promising functional material system. Combined computational modeling with experimental analysis to investigate competing explanations, build a rigorous evidence-based account of the phenomenon, and establish its implications for novel device architectures. The work resulted in a co-first-author Nature publication and a patent contribution.",
     image: "assets/project-domain-walls.jpg",
     imageAlt: "Abstract illustration for the materials science publication",
     tags: ["ML for Science", "Publication"],
@@ -55,7 +55,7 @@ const projects = [
     linkLabel: "Read paper"
   },
   {
-    title: "CNN for a Magnetic Phase Transition",
+    title: "Deep Learning for Magnetic Phase Transitions",
     description: "Monte Carlo simulation of the 2D Ising model and a PyTorch CNN that classifies its phases, trained on the square lattice and tested on a lattice it hadn't seen (triangular). Named the most notable project of the semester by the course professor.",
     image: "assets/project-cnn-ising.jpg",
     imageAlt: "Abstract illustration for the Ising model CNN project",
@@ -65,7 +65,7 @@ const projects = [
   },
   {
     title: "High-Performance BTE Solver: Testing Infrastructure",
-    description: "Team course project (scientific computing, 2022) on a first-principles Boltzmann Transport Equation solver. My part: serial and MPI-parallel unit tests for its numerical routines and parameter broadcasting, built with pfUnit and CMake for automated validation.",
+    description: "Team course project (Scientific Computing, 2022) on a first-principles Boltzmann Transport Equation solver. My part: serial and MPI-parallel unit tests for its numerical routines and parameter broadcasting, built with pfUnit and CMake for automated validation.",
     image: "assets/project-bte-solver.jpg",
     imageAlt: "Abstract illustration for the BTE solver testing project",
     tags: ["Evaluation"],
