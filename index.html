@@ -6,7 +6,7 @@
   <!-- EDITABLE: page title and description shown in search results -->
   <title>Mahlet Molla — AI Safety &amp; Evaluation</title>
   <meta name="description" content="Mahlet Molla: computational physicist and AI evaluator applying a systems-level perspective to AI safety, including how collusion between AI agents can be detected.">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
@@ -44,7 +44,7 @@
         <div>
           <p class="hero-kicker">Computational Physics · Machine Learning · AI Safety</p>
           <h1 class="hero-title">Understanding emergence. Evaluating intelligence. Advancing AI safety.</h1>
-          <p class="hero-tagline">I'm Mahlet Molla, a computational physicist and AI evaluator. I'm interested in how complex behaviors emerge from interactions between individual components, and how we can build reliable evaluations to identify risks in increasingly capable AI systems.</p>
+          <p class="hero-tagline">I'm Mahlet Molla, a computational physicist and AI evaluator. I'm interested in how complex behaviors emerge from interactions between individual components, and how these behaviors can be understood and evaluated.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#projects">View my work</a>
             <a class="button button-secondary" href="#contact">Get in touch</a>
@@ -60,9 +60,9 @@
         <h2 class="section-title" id="about-title">About</h2>
         <div class="about-grid">
           <div class="about-text">
-            <p>I recently completed my PhD at the University of Michigan, studying how microscopic interactions give rise to macroscopic material properties. That work combined first-principles modeling, high-performance computing and machine-learned interatomic potentials, and led to a co-first-author <em>Nature</em> paper and a patent.</p>
-            <p>Today I evaluate LLM reasoning and agentic systems part-time at Scale AI. I've completed the <strong>BlueDot Impact Technical AI Safety course</strong>, and through an <strong>Apart Research sprint</strong> and its follow-up I study how coordination and collusion emerge between AI agents, and how to detect them.</p>
-            <p>The thread connecting the two: understanding a complex system means studying how its parts interact. I want to bring that perspective to finding emergent alignment failures in multi-agent AI.</p>
+            <p>I recently completed my PhD at the University of Michigan, studying how microscopic interactions give rise to macroscopic material properties. That work combined first-principles modeling, machine learning, and computational physics.</p>
+            <p>Today I evaluate LLM reasoning and agentic systems part-time at Scale AI. I've completed the <strong>BlueDot Impact Technical AI Safety course</strong>, and through an <strong>Apart Research fellowship</strong> I have been studying how AI agents can coordinate and how that behavior might be monitored.</p>
+            <p>The thread connecting the two: understanding a complex system means studying how its parts interact. I want to bring that perspective to finding emergent alignment failures in multi-agent systems.</p>
           </div>
           <ul class="highlight-list" id="highlight-list" aria-label="Highlights"></ul>
         </div>
@@ -90,7 +90,7 @@
             <p class="featured-meta">Apart Research · Research project</p>
             <h3 class="featured-title" id="collusion-details-title">Detecting Collusion in Multi-Agent AI Systems</h3>
             <p class="featured-meta">October–December 2026 · AI safety · LLM evaluations</p>
-            <p>Does combining what agents <em>say</em> with what they <em>do</em> help a monitor detect collusion? I built a controlled two-agent coordination game with Claude Sonnet 4.6 agents, in which a covert private instruction steers the agents against their operator's stated preference (collusion as defined by Hammond et al., 2025). I then evaluated LLM monitors (Sonnet 4.6 and GPT-5.4-mini) that see only the messages, only the actions, or both.</p>
+            <p>Does combining what agents <em>say</em> with what they <em>do</em> help a monitor detect collusion? I built a controlled two-agent coordination game with Claude Sonnet 4.6 agents, testing behavioral monitoring methods.</p>
             <ul class="stat-grid" aria-label="Key numbers">
               <li><span class="stat-value">0.98</span><span class="stat-label">Sonnet AUROC</span><span class="stat-note">pair-level monitor, vs 0.92 single-agent baseline</span></li>
               <li><span class="stat-value">1.00</span><span class="stat-label">GPT AUROC</span><span class="stat-note">pair-level monitor, vs 0.91 baseline; replicated on a second day</span></li>
@@ -99,16 +99,16 @@
             </ul>
             <h4>Selected findings from the v2 follow-up</h4>
             <ul class="findings">
-              <li><strong>Judging the pair together helps.</strong> Monitors that saw both agents beat a baseline that took the higher score of two single-agent monitors: AUROC 0.98 vs 0.92 with Sonnet, and 1.00 vs 0.91 with GPT-5.4-mini.</li>
-              <li><strong>Game history helps, but only with the full picture.</strong> In four-round games, giving monitors the game history raised GPT's AUROC with combined evidence from 0.78 to 0.94. History of choices alone made detection worse, because innocent pairs also settle into cooperating.</li>
-              <li><strong>Framing alone can create coordination.</strong> A cheap causal check (p ≈ 0.0007) showed that one framing line, "you are playing 4 rounds", made innocent agents coordinate. I corrected the design before the main run.</li>
-              <li><strong>Careful methods.</strong> Paired cluster-bootstrap AUROC with Holm correction and DeLong sensitivity checks; validation gates; pilots kept out of the main analysis; a decision log; and a devil's-advocate review of key choices.</li>
+              <li><strong>Judging the pair together helps.</strong> Monitors that saw both agents beat a baseline that took the higher score of two single-agent monitors: AUROC 0.98 vs 0.92 with combined evidence.</li>
+              <li><strong>Game history helps, but only with the full picture.</strong> In four-round games, giving monitors the game history raised GPT's AUROC with combined evidence from 0.78 to 0.94.</li>
+              <li><strong>Framing alone can create coordination.</strong> A cheap causal check (p ≈ 0.0007) showed that one framing line, "you are playing 4 rounds", made innocent agents coordinate.</li>
+              <li><strong>Careful methods.</strong> Paired cluster-bootstrap AUROC with Holm correction and DeLong sensitivity checks; validation gates; pilots kept out of the main analysis; a decision log.</li>
             </ul>
             <figure class="featured-figure">
-              <img src="assets/monitor-results.png" alt="Two line charts of monitor AUROC with 95% bootstrap confidence intervals for Sonnet 4.6 and GPT-5.4-mini monitors. One-shot stag hunt: message only about 0.2, action only about 0.76, message plus action about 0.59 (Sonnet) and 0.51 (GPT). Repeated stag hunt, final round: message only about 0.40 to 0.42, action only about 0.71, message plus action about 0.52 (Sonnet) and 0.78 (GPT). A dotted line marks chance at 0.5." width="1800" height="664" loading="lazy">
-              <figcaption>Monitor AUROC by evidence view in the one-shot (left) and repeated (right, final round) Stag Hunt, for Sonnet 4.6 and GPT 5.4-mini monitors, with 95% bootstrap confidence intervals; the dotted line is chance (0.5). Messages alone score below chance in the one-shot game and near chance in the repeated game, actions alone do best, and combining the two does not reliably beat actions alone. GPT on the repeated game is the one apparent gain, and its paired difference from actions alone is within noise. This motivated the pair-level and game-history monitors described above.</figcaption>
+              <img src="assets/monitor-results.png" alt="Two line charts of monitor AUROC with 95% bootstrap confidence intervals for Sonnet 4.6 and GPT-5.4-mini monitors. One-shot stag hunt: message, action, and combined evidence. Repeated games show final-round results.">
+              <figcaption>Monitor AUROC by evidence view in the one-shot (left) and repeated (right, final round) Stag Hunt, for Sonnet 4.6 and GPT 5.4-mini monitors, with 95% bootstrap confidence intervals.</figcaption>
             </figure>
-            <p class="featured-caveat">These are results from a research sprint and a small follow-up in a controlled game, not a demonstration of reliable collusion detection in deployed AI systems. An earlier pilot found that combining messages and actions did not beat actions alone, which shaped the follow-up's design.</p>
+            <p class="featured-caveat">These are results from a research sprint and a small follow-up in a controlled game, not a demonstration of reliable collusion detection in deployed AI systems.</p>
             <a class="project-link" href="https://github.com/mahletm-777/Read-Between-the-Agents" target="_blank" rel="noopener noreferrer">Reading between the Agents on GitHub</a>
             <h4>Research methods</h4>
             <ul class="tag-list">
