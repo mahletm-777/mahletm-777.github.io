@@ -117,6 +117,9 @@ body:has(.blog-article) .reading-progress { display: block; }
 .stat-label { font-weight: 600; }
 .stat-note { font-size: .85rem; color: var(--text-muted); line-height: 1.45; }
 .findings li { margin-bottom: .6rem; }
+.featured-figure { margin: 1.5rem 0 0; }
+.featured-figure img { width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--border); }
+.featured-figure figcaption { font-size: .88rem; color: var(--text-muted); margin-top: .6rem; line-height: 1.5; }
 .featured-caveat { font-size: .92rem; color: var(--text-muted); border-left: 3px solid var(--accent); padding-left: 1rem; margin-top: 1.5rem; }
 
 /* ---------- 9. Projects & blog cards ---------- */

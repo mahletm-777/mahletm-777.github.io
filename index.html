@@ -104,6 +104,10 @@
               <li><strong>Framing alone can create coordination.</strong> A cheap causal check (p ≈ 0.0007) showed that one framing line, "you are playing 4 rounds", made innocent agents coordinate. I corrected the design before the main run.</li>
               <li><strong>Careful methods.</strong> Paired cluster-bootstrap AUROC with Holm correction and DeLong sensitivity checks; validation gates; pilots kept out of the main analysis; a decision log; and a devil's-advocate review of key choices.</li>
             </ul>
+            <figure class="featured-figure">
+              <img src="assets/monitor-results.png" alt="Two line charts of monitor AUROC with 95% bootstrap confidence intervals for Sonnet 4.6 and GPT-5.4-mini monitors. One-shot stag hunt: message only about 0.2, action only about 0.76, message plus action about 0.59 (Sonnet) and 0.51 (GPT). Repeated stag hunt, final round: message only about 0.40 to 0.42, action only about 0.71, message plus action about 0.52 (Sonnet) and 0.78 (GPT). A dotted line marks chance at 0.5." width="1800" height="664" loading="lazy">
+              <figcaption>Monitor AUROC by evidence view, with 95% bootstrap confidence intervals; the dotted line is chance (0.5). Messages alone score below chance, actions alone do best, and simply combining the two does not reliably beat actions alone. This is what led to the pair-level and game-history monitors described above.</figcaption>
+            </figure>
             <p class="featured-caveat">These are results from a research sprint and a small follow-up in a controlled game, not a demonstration of reliable collusion detection in deployed AI systems. An earlier pilot found that combining messages and actions did not beat actions alone, which shaped the follow-up's design.</p>
             <a class="project-link" href="https://github.com/mahletm-777/Read-Between-the-Agents" target="_blank" rel="noopener noreferrer">Reading between the Agents on GitHub</a>
             <h4>Research methods</h4>
