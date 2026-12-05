@@ -15,7 +15,7 @@ const highlights = [
   { label: "Industry", value: "Intel intern, Outstanding Intern Award (2024)" },
   { label: "Education", value: "PhD, Materials Science & Eng., Michigan (2026) · BS, Chemical Physics, Rice (2021)" },
   { label: "Publication", value: "Co-first author, Nature (2025)" },
-  { label: "Tools", value: "Python, NumPy, pandas, PyTorch, scikit-learn, Inspect, LangChain, Jupyter, Git, Bash/Linux, HPC" }
+  { label: "Tools", value: "Python, NumPy, pandas, PyTorch, scikit-learn, LangChain, Jupyter, Git, Bash/Linux, HPC" }
 ];
 
 const researchAreas = [
