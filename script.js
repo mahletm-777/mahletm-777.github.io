@@ -4,64 +4,58 @@
 
 /* ---------- 1. EDITABLE CONTENT ---------- */
 const siteConfig = {
-  email: "your.email@example.com", // REPLACE
   socialLinks: [
-    { label: "GitHub", url: "https://github.com/your-username" }, // REPLACE
-    { label: "LinkedIn", url: "https://www.linkedin.com/in/your-profile" }, // REPLACE
-    { label: "Google Scholar", url: "https://scholar.google.com/" }, // REPLACE
-    { label: "LessWrong / Alignment Forum", url: "https://www.lesswrong.com/" } // REPLACE or remove
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/mahlet-molla/" },
+    { label: "GitHub", url: "https://github.com/mahletm-777" }
   ]
 };
 
 const highlights = [
-  { label: "Current role", value: "LLM / Agentic AI Evaluator, Scale AI" },
-  { label: "Education", value: "PhD, Materials Science & Engineering — [University]" },
-  { label: "AI Safety training", value: "BlueDot Impact — Technical AI Safety" },
-  { label: "Research sprint", value: "Apart Research — AI Collusion" },
-  { label: "Tools", value: "Python, PyTorch, scikit-learn, pandas" }
+  { label: "Now", value: "LLM evaluation (Human Frontier Specialist), Scale AI" },
+  { label: "Education", value: "PhD, Materials Science & Engineering, University of Michigan (2026) · BS, Chemical Physics, Rice University (2021)" },
+  { label: "Publication", value: "Co-first author, Nature (2025)" },
+  { label: "AI safety", value: "BlueDot Impact Technical AI Safety · Apart Research sprint on collusion" },
+  { label: "Tools", value: "Python, PyTorch, pandas, scikit-learn, Inspect, HPC, LAMMPS, VASP" }
 ];
 
 const researchAreas = [
-  { icon: "🧪", title: "LLM & Agent Evaluation", text: "Designing rigorous evals for reasoning, tool use, and long-horizon agent behavior." },
-  { icon: "🤝", title: "Multi-agent Collusion", text: "Detecting when AI agents coordinate in unintended ways, and how to monitor for it." },
-  { icon: "🛡️", title: "AI Safety & Alignment", text: "Scalable oversight, dangerous-capability evaluations, and robustness." },
-  { icon: "⚛️", title: "ML for Science", text: "Applying machine learning and data science to materials discovery and characterization." }
+  { icon: "🤝", title: "Collusion and covert coordination", text: "When do AI agents coordinate against their operator's interests, and how can we tell that apart from ordinary, innocent cooperation?" },
+  { icon: "🔍", title: "Monitoring with more than one kind of evidence", text: "What messages, actions and interaction history each reveal, and when combining them helps a monitor (and when it doesn't)." },
+  { icon: "🧪", title: "Evaluating agentic systems", text: "Rubric design, failure categories, and tool-use reliability for LLM agents doing multi-step tasks." },
+  { icon: "🌐", title: "Does it hold up elsewhere?", text: "Whether a behaviour, or a monitor's ability to catch it, survives a change of game, payoffs or wording." }
 ];
 
 const projects = [
   {
-    title: "AI Collusion Research Sprint",
-    description: "Apart Research sprint project investigating collusion between language-model agents. [Placeholder: summarize your method and findings.]",
+    title: "AI Collusion Monitoring (Apart Research sprint + follow-up, Oct–Dec 2026)",
+    description: "A two-agent game (Claude Sonnet 4.6) where a hidden instruction pushes agents against their operator's stated preference, plus LLM monitors that see messages, actions, or both. Monitors that judge the pair together beat the best single-agent monitor (AUROC 0.98 vs 0.92). A cheap causal check also caught a framing line that made innocent agents coordinate, so the design was fixed before the main run. Ongoing work; about $40 in total API cost.",
     image: "assets/project-ai-collusion-sprint.jpg",
     imageAlt: "Abstract illustration for the AI collusion project",
-    tags: ["AI Safety"],
-    link: "https://github.com/your-username/ai-collusion", // REPLACE
-    linkLabel: "View project"
+    tags: ["AI Safety"]
   },
   {
-    title: "Evaluating Agentic AI Systems",
-    description: "Notes and public write-ups on evaluation methodology for LLM agents. [Placeholder: keep confidential work out.]",
-    image: "assets/project-llm-evaluation.jpg",
-    imageAlt: "Abstract illustration for LLM evaluation",
-    tags: ["Evaluation", "AI Safety"],
-    link: "#blog",
-    linkLabel: "Read on the blog"
-  },
-  {
-    title: "Machine Learning for Materials Properties",
-    description: "PhD research using Python ML models to predict material behavior. [Placeholder: add paper title and venue.]",
+    title: "Electric-field-induced domain walls in wurtzite ferroelectrics",
+    description: "Wang, D., Wang, D., Molla, M. et al., Nature 641 (2025). Co-first author. First-principles modelling compared with atomic-resolution microscopy from experimental collaborators. The findings contributed to a patent.",
     image: "assets/project-materials-ml.jpg",
-    imageAlt: "Abstract illustration for materials science machine learning",
+    imageAlt: "Abstract illustration for the materials science publication",
     tags: ["Publication", "ML for Science"],
-    link: "https://doi.org/", // REPLACE with DOI
+    link: "https://doi.org/10.1038/s41586-025-08812-7",
     linkLabel: "Read paper"
+  },
+  {
+    title: "Machine-learned interatomic potentials (2025–2026)",
+    description: "Trained MACE graph neural network potentials on first-principles data and checked their energy, force and stress errors across distinct physical regimes. Ran them at scale on HPC clusters, finding and fixing memory and communication bottlenecks.",
+    image: "assets/project-llm-evaluation.jpg",
+    imageAlt: "Abstract illustration for machine-learned interatomic potentials",
+    tags: ["ML for Science"]
+  },
+  {
+    title: "Deep learning for a magnetic phase transition (2023)",
+    description: "Trained a PyTorch CNN on Monte Carlo Ising-model data, then tested whether it still worked on a lattice it hadn't seen in training (triangular). Named the most notable project of the semester by the course professor.",
+    image: "assets/project-materials-ml.jpg",
+    imageAlt: "Abstract illustration for the phase-transition project",
+    tags: ["ML for Science"]
   }
-];
-
-const blogPosts = [
-  { title: "From Materials Science to AI Safety", date: "2026-11-01", summary: "Why I'm making the switch and what transferred from my PhD. [Placeholder]", link: "#" },
-  { title: "What I Learned Studying AI Collusion", date: "2026-10-15", summary: "Takeaways from the Apart Research sprint. [Placeholder]", link: "#" },
-  { title: "Notes on Evaluating LLM Agents", date: "2026-09-20", summary: "Practical lessons on building reliable evals. [Placeholder]", link: "#" }
 ];
 
 /* ---------- 2. Helpers ---------- */
@@ -165,10 +159,13 @@ function renderProjects(filter) {
     const body = createElement("div", "project-body");
     const tags = createElement("ul", "tag-list");
     project.tags.forEach((tag) => tags.append(createElement("li", "tag", tag)));
-    const link = createElement("a", "project-link", project.linkLabel);
-    link.href = project.link;
-    if (project.link.startsWith("http")) { link.target = "_blank"; link.rel = "noopener noreferrer"; }
-    body.append(createElement("h3", "", project.title), tags, createElement("p", "", project.description), link);
+    body.append(createElement("h3", "", project.title), tags, createElement("p", "", project.description));
+    if (project.link) {
+      const link = createElement("a", "project-link", project.linkLabel);
+      link.href = project.link;
+      if (project.link.startsWith("http")) { link.target = "_blank"; link.rel = "noopener noreferrer"; }
+      body.append(link);
+    }
     card.append(img, body);
     projectGrid.append(card);
     addReveal(card, index);
@@ -190,28 +187,9 @@ if (filterBar) {
 }
 renderProjects("All");
 
-/* ---------- 9. Blog preview cards ---------- */
-const blogList = document.getElementById("blog-list");
-if (blogList) blogPosts.forEach((post, index) => {
-  const article = createElement("article", "blog-post");
-  const heading = createElement("h3");
-  const link = createElement("a", "", post.title);
-  link.href = post.link;
-  heading.append(link);
-  const date = new Date(`${post.date}T00:00:00`).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
-  article.append(heading, createElement("p", "blog-meta", date), createElement("p", "", post.summary));
-  blogList.append(article);
-  addReveal(article, index);
-});
-
 /* ---------- 10. Social links ---------- */
 const socialList = document.getElementById("social-list");
 if (socialList) {
-  const emailItem = createElement("li");
-  const emailLink = createElement("a", "", `✉ ${siteConfig.email}`);
-  emailLink.href = `mailto:${siteConfig.email}`;
-  emailItem.append(emailLink);
-  socialList.append(emailItem);
   siteConfig.socialLinks.forEach((social) => {
     const item = createElement("li");
     const link = createElement("a", "", social.label);
@@ -220,27 +198,6 @@ if (socialList) {
     socialList.append(item);
   });
 }
-
-/* ---------- 11. Contact form (mailto — no backend) ---------- */
-const form = document.getElementById("contact-form");
-const statusEl = document.getElementById("form-status");
-if (form && statusEl) form.addEventListener("submit", (event) => {
-  event.preventDefault();
-  const name = form.elements.name.value.trim();
-  const email = form.elements.email.value.trim();
-  const message = form.elements.message.value.trim();
-  if (!name || !email || !message || !form.elements.email.checkValidity()) {
-    statusEl.textContent = "Please fill in all fields with a valid email.";
-    statusEl.className = "form-status is-error";
-    return;
-  }
-  const subject = encodeURIComponent(`Website message from ${name}`);
-  const body = encodeURIComponent(`${message}\n\n— ${name} (${email})`);
-  window.location.href = `mailto:${siteConfig.email}?subject=${subject}&body=${body}`;
-  statusEl.textContent = "Opening your email app…";
-  statusEl.className = "form-status is-success";
-  form.reset();
-});
 
 /* ---------- 12. Reading progress for long-form blog pages ---------- */
 const progressBar = document.getElementById("reading-progress");
