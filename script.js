@@ -29,7 +29,7 @@ const projects = [
   {
     title: "Multi-Agent Coordination Evaluation",
     description: "Can LLM monitors catch AI agents that covertly coordinate against their operator? A controlled two-agent game with Claude Sonnet 4.6 agents, and monitors that read messages, actions, or both. Apart Research sprint and follow-up, Oct–Dec 2026.",
-    image: "assets/project-ai-collusion-sprint.jpg",
+    image: "assets/project-multi-agent.jpg",
     imageAlt: "Abstract illustration for the multi-agent coordination project",
     tags: ["AI Safety", "Evaluation"],
     detailsTemplate: "collusion-details",
@@ -38,7 +38,7 @@ const projects = [
   {
     title: "LLM Debates",
     description: "Evaluating LLM alignment and consistency under adversarial pressure: a proof-of-concept, debate-based evaluation pipeline covering data collection, analysis and reporting, to study how to tell truth-tracking reasoning from persuasive but invalid arguments.",
-    image: "assets/project-llm-evaluation.jpg",
+    image: "assets/project-llm-debates.jpg",
     imageAlt: "Abstract illustration for the LLM debates project",
     tags: ["AI Safety"],
     link: "https://github.com/mahletm-777/LLM-Debates",
@@ -47,7 +47,7 @@ const projects = [
   {
     title: "Electric-field-induced domain walls in wurtzite ferroelectrics",
     description: "Wang, D., Wang, D., Molla, M. et al., Nature 641 (2025). Co-first author. First-principles modelling compared with atomic-resolution microscopy from experimental collaborators. The findings contributed to a patent.",
-    image: "assets/project-materials-ml.jpg",
+    image: "assets/project-domain-walls.jpg",
     imageAlt: "Abstract illustration for the materials science publication",
     tags: ["ML for Science", "Publication"],
     link: "https://doi.org/10.1038/s41586-025-08812-7",
@@ -56,7 +56,7 @@ const projects = [
   {
     title: "CNN for a Magnetic Phase Transition",
     description: "Monte Carlo simulation of the 2D Ising model and a PyTorch CNN that classifies its phases, trained on the square lattice and tested on a lattice it hadn't seen (triangular). Named the most notable project of the semester by the course professor.",
-    image: "assets/project-materials-ml.jpg",
+    image: "assets/project-cnn-ising.jpg",
     imageAlt: "Abstract illustration for the Ising model CNN project",
     tags: ["ML for Science"],
     link: "https://github.com/mahletm-777/2DIsing_CNN",
@@ -65,7 +65,7 @@ const projects = [
   {
     title: "High-Performance BTE Solver: Testing Infrastructure",
     description: "Team course project (scientific computing, 2022) on a first-principles Boltzmann Transport Equation solver. My part: serial and MPI-parallel unit tests for its numerical routines and parameter broadcasting, built with pfUnit and CMake for automated validation.",
-    image: "assets/project-llm-evaluation.jpg",
+    image: "assets/project-bte-solver.jpg",
     imageAlt: "Abstract illustration for the BTE solver testing project",
     tags: ["Evaluation"],
     link: "https://github.com/awvio/ners570_bte",
