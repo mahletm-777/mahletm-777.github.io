@@ -6,7 +6,8 @@
 const siteConfig = {
   socialLinks: [
     { label: "LinkedIn", url: "https://www.linkedin.com/in/mahlet-molla/" },
-    { label: "GitHub", url: "https://github.com/mahletm-777" }
+    { label: "GitHub", url: "https://github.com/mahletm-777" },
+    { label: "Email", url: "mailto:mmolla@umich.edu"}
   ]
 };
 
@@ -47,7 +48,7 @@ const projects = [
   },
   {
     title: "Uncovering New Mechanisms in Semiconductor Research",
-    description: "Co-led an interdisciplinary research project that uncovered a previously unexplored physical mechanism in a promising functional material system. Combined computational modeling with experimental analysis to investigate competing explanations, build a rigorous evidence-based account of the phenomenon, and establish its implications for novel device architectures. The work resulted in a co-first-author Nature publication and a patent contribution.",
+    description: "Co-led an interdisciplinary research project that uncovered a previously unexplored physical mechanism by combining computational modeling with experimental analysis to investigate competing explanations. The work resulted in a co-first-author Nature publication and a patent contribution.",
     image: "assets/project-domain-walls.jpg",
     imageAlt: "Abstract illustration for the materials science publication",
     tags: ["ML for Science", "Publication"],
