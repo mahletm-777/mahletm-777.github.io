@@ -19,10 +19,11 @@ const highlights = [
 ];
 
 const researchAreas = [
-  { icon: "🤝", title: "Collusion and covert coordination", text: "When do AI agents coordinate against their operator's interests, and how can we tell that apart from ordinary, innocent cooperation?" },
-  { icon: "🔍", title: "Monitoring with more than one kind of evidence", text: "What messages, actions and interaction history each reveal, and when combining them helps a monitor (and when it doesn't)." },
-  { icon: "🧪", title: "Evaluating agentic systems", text: "Rubric design, failure categories, and tool-use reliability for LLM agents doing multi-step tasks." },
-  { icon: "🌐", title: "Does it hold up elsewhere?", text: "Whether a behaviour, or a monitor's ability to catch it, survives a change of game, payoffs or wording." }
+  { icon: "🧠", title: "Emergent misalignment and model behavior", text: "How does misaligned behavior emerge, and what signals can reveal it? I'm interested in studying model behavior through chain-of-thought (an observable trace, not necessarily a faithful view of the model's reasoning), tool-use trajectories and interaction patterns, to find early signs of strategic behavior, deception and misalignment." },
+  { icon: "🔬", title: "Mechanistic interpretability and internal representations", text: "What internal representations and mechanisms go with model behaviors and alignment failures? I'm interested in techniques such as persona vectors and activation-based analysis, to understand how behavioral tendencies emerge and persist, while keeping behavioral and mechanistic evidence distinct." },
+  { icon: "🤝", title: "Multi-agent collusion and covert coordination", text: "When do AI agents coordinate against their operator's interests, and how can we tell covert collusion apart from ordinary, benign cooperation? I'm interested in how strategic and potentially deceptive coordination emerges through interactions between agents." },
+  { icon: "🔍", title: "Behavioral monitoring and evaluation", text: "What can messages, actions, tool calls and interaction histories reveal about an agent's behavior? I'm interested in reliable monitoring and evaluation methods that combine several sources of evidence to catch failures a single signal might miss." },
+  { icon: "🌐", title: "Generalization and robustness of evaluations", text: "Do behavioral signals and monitoring methods hold up across models, environments, games and prompting conditions? I'm interested in testing whether detected behaviors and evaluation methods stay reliable when incentives, interaction structures and context change." }
 ];
 
 const projects = [

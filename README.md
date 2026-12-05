@@ -22,10 +22,11 @@ My PhD at the University of Michigan (2026) used first-principles simulations, m
 
 ## Research interests
 
-- **Collusion and covert coordination:** telling agents that work against their operator apart from innocent cooperation.
-- **Monitoring with more than one kind of evidence:** what messages, actions and history each reveal.
-- **Evaluating agentic systems:** rubric design, failure categories, tool-use reliability.
-- **Does it hold up elsewhere?** Whether behaviours and monitors survive a change of game, payoffs or wording.
+- **Emergent misalignment and model behavior:** signals in chain-of-thought, tool use and interaction patterns.
+- **Mechanistic interpretability and internal representations:** persona vectors, activation-based analysis.
+- **Multi-agent collusion and covert coordination:** telling covert collusion apart from benign cooperation.
+- **Behavioral monitoring and evaluation:** combining messages, actions, tool calls and history.
+- **Generalization and robustness of evaluations:** across models, environments, games and prompts.
 
 ## Projects & publications
 
