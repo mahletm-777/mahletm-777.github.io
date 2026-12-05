@@ -61,6 +61,15 @@ const projects = [
     tags: ["ML for Science"],
     link: "https://github.com/mahletm-777/2DIsing_CNN",
     linkLabel: "View on GitHub"
+  },
+  {
+    title: "High-Performance BTE Solver: Testing Infrastructure",
+    description: "Team course project (scientific computing, 2022) on a first-principles Boltzmann Transport Equation solver. My part: serial and MPI-parallel unit tests for its numerical routines and parameter broadcasting, built with pfUnit and CMake for automated validation.",
+    image: "assets/project-llm-evaluation.jpg",
+    imageAlt: "Abstract illustration for the BTE solver testing project",
+    tags: ["Evaluation"],
+    link: "https://github.com/awvio/ners570_bte",
+    linkLabel: "View on GitHub"
   }
 ];
 
